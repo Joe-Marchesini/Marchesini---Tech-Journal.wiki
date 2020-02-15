@@ -66,11 +66,20 @@ show mac-address-table (Will display the switches MAC table)
 
 
 * Lab 4.3:
-Document the use of "Simulation Mode"
-Document how to save configurations on routers
-Enter useful Packet Tracer Tips/Tricks you pick up
+Packet Tracer "Simulation Mode":
+-By pressing simulation in the bottom right corner you activate this mode.
+-This allows you to step through sending messages through a network you have create and make simulations of many different things to test your network.
+
+Save configurations on routers:
+-Open the router Router
+-Config Tab
+-Save NVRAM
+
+Tips:
+-Remember to turn on the router and its ports individually.
 
 
 * Lab 5.1:
 How did you connect to the edge router?
+- By setting my IP address and 
 How did you configure the interfaces on your edge router?
