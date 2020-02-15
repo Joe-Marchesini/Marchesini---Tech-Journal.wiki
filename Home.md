@@ -81,5 +81,20 @@ Tips:
 
 * Lab 5.1:
 How did you connect to the edge router?
-- By setting my IP address and 
+-By setting my IP address, subnet mask and default gateway.
+-Then configuring the router to match.
+
+Sign in to router:
+-Open a web browser and go to 192.168.1.1. 1 point
+-You should get a page saying that your connection is not secure.
+-Click on the 'Advanced' button in the lower right, and then click the 'Add Exception' button that appears at the bottom of the page.
+-In the new window that pops up, uncheck the 'Permanently store this exception' box in the lower left, and then click the 'Confirm Security Exception' button.
+-You should now see the login page. Log in with the following credentials:
+user:ubnt
+password:ubnt
+
 How did you configure the interfaces on your edge router?
+-From the Dashboard Interfaces window, click "Actions" for the interface you want to change, and then click "Config".
+-In the window that pops up, choose "Manually Define IP Address" in the Address drop-down menu.
+-Assign the IPs
+
