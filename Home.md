@@ -1,1 +1,74 @@
-Welcome to the Marchesini---Tech-Journal wiki!
+Marchesini---Tech-Journal:
+* Unique Notes:
+ipconfig (Windows)
+ipconfig /all (Windows)
+ifconfig (Linux)
+ip route show (Linux)
+
+
+* Lab 1.1:
+VMs:
+-Start up VMware Workstation Window
+-Click VM tab
+-Start VM
+
+
+* Lab 2.1:
+Steps to boot your workstation to Kali:
+-Plug the USB thumb drive
+-Press power button on PC
+-Once off press it again
+-Spam f8 until boot menu appears, select "VenderCoProductMode"
+-MultiBootUSB menu appears select "kali-linux-..."
+-Kali menu appears select "Live (amd64)"
+
+What steps do you take to change the IP address for in Kali?
+What troubleshooting steps did you have to take to apply your IP changes?
+
+* Lab 2.2:
+Wireshark:
+-Start wireshark
+-Select eth0
+-Start capture
+
+ICMP Ping Request packet - is a packet that gets sent out when pinging. This works through a request and reply.
+
+
+* Lab 3.1:
+Admin Command Prompt:
+-Right click command prompt and press run as admin.
+
+Wireshark - ARP packets - Capture destination and source MAC addresses.
+
+
+* Lab 3.2:
+Kali MAC commands:
+macchanger --help (See commands)
+macchanger -s eth0 (See MAC addresses)
+macchanger -m xx:xx:xx:xx:xx:xx eth0 (Change MAC address)
+
+
+* Lab 4.1:
+Packet Tracer download:
+-Go to Cisco Website and find windowsx64 download
+-Follow installer
+
+
+* Lab 4.2:
+Packet Tracer Switch command notes:
+-Switch#
+-If the prompt looks like:  Switch>,  then type enable to enter admin mode
+-If the prompt looks like  Switch (config)#  type exit to get back to the basic mode for admin
+
+show mac-address-table (Will display the switches MAC table)
+
+
+* Lab 4.3:
+Document the use of "Simulation Mode"
+Document how to save configurations on routers
+Enter useful Packet Tracer Tips/Tricks you pick up
+
+
+* Lab 5.1:
+How did you connect to the edge router?
+How did you configure the interfaces on your edge router?
