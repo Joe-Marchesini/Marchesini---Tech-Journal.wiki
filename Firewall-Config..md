@@ -4,4 +4,10 @@ Firewall is cabled to have two network adaptors, one to the WAN and another to t
 * Network adaptor 1 is set to "SYS255-01-WAN"
 * Network adaptor 2 is set to "SYS255-01-LAN-joseph.marchesini"
 ![image](https://user-images.githubusercontent.com/39593578/188337853-00075d62-ee95-4442-bebf-c1b4ef42d3d0.png)
-
+## Firewall Interface assignment
+This is where the WAN and LAN are hooked up to their respective em0 and em1 interfaces to be used by the firewall.
+* Turn on and open the firewall through vSphere
+* Enter option 1
+  * Set WAN interface to em0
+  * Set Lan interface to em1
+![image](https://user-images.githubusercontent.com/39593578/188338058-0b378875-92b7-4d1c-84a4-fabe2c0f6f5c.png)
