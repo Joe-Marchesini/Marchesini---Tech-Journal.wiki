@@ -12,3 +12,12 @@ This is where the WAN and LAN are hooked up to their respective em0 and em1 inte
   * Set Lan interface to em1
 
 ![image](https://user-images.githubusercontent.com/39593578/188338058-0b378875-92b7-4d1c-84a4-fabe2c0f6f5c.png)
+## Interface IP assignment
+Now each interface, em0(WAN) and em1(LAN) will be set their respective IPs from the Network assignments given to us.
+* Enter option 2
+  * Select 1 for WAN
+    * Enter WAN IP, ex. 10.0.17.104
+    * Enter subnet, ex. 24
+    * Enter Upstream Gateway, ex. 10.0.17.2
+    * Bypass IPv6
+    * No to HTTP, not secure
