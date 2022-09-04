@@ -29,3 +29,5 @@ Now repeat for LAN
     * Enter subnet, ex. 24
     * Bypass IPv6
     * No to HTTP, not secure
+
+![image](https://user-images.githubusercontent.com/39593578/188338366-7908d097-7e6e-4b6e-9e1d-21f063147fab.png)
