@@ -1,1 +1,1 @@
-# Configuration of vShpere firewall (fw01)
+# Configuration of pfsense firewall (fw01)
