@@ -31,3 +31,14 @@ Now repeat for LAN
     * No to HTTP, not secure
 
 ![image](https://user-images.githubusercontent.com/39593578/188338366-7908d097-7e6e-4b6e-9e1d-21f063147fab.png)
+
+## Online Wizard setup for pfsense
+This is where we enter our settings for the firewall using the online GUI.
+* General Info
+  * Enter a Hostname, ex. fw1-joe
+  * Enter Domain name, ex. joe.local
+  * Enter Primary DNS, 8.8.8.8
+* WAN Interface
+  * RFC1918 Networks setting: Uncheck "Block private networks from entering via WAN"
+* Root Password
+  * Set secure password, don't forget it!
