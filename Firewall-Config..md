@@ -10,4 +10,5 @@ This is where the WAN and LAN are hooked up to their respective em0 and em1 inte
 * Enter option 1
   * Set WAN interface to em0
   * Set Lan interface to em1
+
 ![image](https://user-images.githubusercontent.com/39593578/188338058-0b378875-92b7-4d1c-84a4-fabe2c0f6f5c.png)
