@@ -21,3 +21,11 @@ Now each interface, em0(WAN) and em1(LAN) will be set their respective IPs from 
     * Enter Upstream Gateway, ex. 10.0.17.2
     * Bypass IPv6
     * No to HTTP, not secure
+
+Now repeat for LAN
+* Enter option 2
+  * Select 2 for LAN
+    * Enter LAN IP, ex. 10.0.5.2
+    * Enter subnet, ex. 24
+    * Bypass IPv6
+    * No to HTTP, not secure
