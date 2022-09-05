@@ -1,0 +1,1 @@
+# Setup of google remote desktop and wireguard on Kali VM
