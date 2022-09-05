@@ -1,1 +1,3 @@
-# Setup of google remote desktop and wireguard on Kali VM
+# Initial setup of Kali VM
+## Google Remote Desktop setup
+## Wireguard setup
