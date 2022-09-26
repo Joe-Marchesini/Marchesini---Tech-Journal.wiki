@@ -1,0 +1,1 @@
+Risk Management Framework is a guideline used by companies to minimize risk.
