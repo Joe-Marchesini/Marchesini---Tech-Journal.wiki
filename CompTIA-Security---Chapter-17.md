@@ -20,4 +20,12 @@ At some point a disaster is bound to happen no matter how much you try to avoid 
 
 ## Privacy
 This is the protection of sensitive information.
-* 
+* Sensitive information Inventory
+  * Personally identifiable information
+  * Protected health information
+  * Financial information
+  * Government information
+* Information Classification
+  * Top secret
+  * Secret
+  * Confidential
