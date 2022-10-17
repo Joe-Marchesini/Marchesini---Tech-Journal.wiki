@@ -29,3 +29,4 @@ This is the protection of sensitive information.
   * Top secret
   * Secret
   * Confidential
+  * Unclassified
