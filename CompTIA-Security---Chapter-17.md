@@ -8,4 +8,4 @@ Risk Management and security notes on Chapter 17 from reading
   * Intellectual Property Theft
   * Software compliance
 * Risk Management Strategies - Used to address risk
-  * [[]]
+  * [[Risk Management Process]]
