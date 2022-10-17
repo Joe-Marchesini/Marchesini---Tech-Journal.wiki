@@ -9,3 +9,11 @@ Risk Management and security notes on Chapter 17 from reading
   * Software compliance
 * Risk Management Strategies - Used to address risk
   * [[Risk Management Process]]
+
+## Disaster Recovery Planning
+At some point a disaster is bound to happen no matter how much you try to avoid risk. So when it does happen you better have a plan in place to deal with it.
+* Business Impact Analysis (BIA)
+  * Mean time between failures
+  * Mean time to repair
+  * Recovery Time Objective
+  * Recovery Point Objective
