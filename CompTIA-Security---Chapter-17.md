@@ -17,3 +17,7 @@ At some point a disaster is bound to happen no matter how much you try to avoid 
   * Mean time to repair
   * Recovery Time Objective
   * Recovery Point Objective
+
+## Privacy
+This is the protection of sensitive information.
+* 
