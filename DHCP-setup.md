@@ -14,3 +14,10 @@ Resource Used: https://www.techtarget.com/searchnetworking/tip/A-guide-to-Window
     * Select Domain Controller
     * Under Features, Remote Server Administration Tools, Role Administration Tools
       * Select DHCP Server Tools
+  * Adding a DHCP scope
+    * Open DHCP Server Tools
+      * Select DHCP server to be managed
+      * Right click IPv4 select New Scope...
+        * Setup IP range, default gateway, DNS server and any other desired DHCP features in your scope
+
+* Set workstations to be managed by DHCP and enjoy!
