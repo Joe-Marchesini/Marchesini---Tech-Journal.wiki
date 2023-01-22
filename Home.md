@@ -3,10 +3,10 @@ This Wiki contains the documentation from cybersecurity courses taken at Champla
 ## First Year
 * [[NET-150]] - Networking Fundamentals
 ***
-Senior Year (First Semester)
+## Senior Year (First Semester)
 * [[SYS-255]] - System Admin
 * [[SEC-335]] - Ethical Pen/Hacking
 * [[SEC-345]] - Info Assurance
 ***
-Senior Year (Second Semester)
+## Senior Year (Second Semester)
 * [[SEC-350]] - Enterprise and Network Security
