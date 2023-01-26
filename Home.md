@@ -10,3 +10,4 @@ This Wiki contains the documentation from cybersecurity courses taken at Champla
 ***
 ## Senior Year (Second Semester)
 * [[SEC-350]] - Enterprise and Network Security
+* [[SYS-265]] - System Admin II
