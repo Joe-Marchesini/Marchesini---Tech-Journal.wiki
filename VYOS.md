@@ -27,4 +27,4 @@
 * commit
 * save
 ### To see nat rule (will only work if you have at least 1 nat rule made already)
-* show net source rule 10
+* show nat source rule 10
