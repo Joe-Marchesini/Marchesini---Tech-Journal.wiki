@@ -28,3 +28,7 @@
 * save
 ### To see nat rule (will only work if you have at least 1 nat rule made already)
 * show nat source rule 10
+
+## RIP setup
+* set protocols rip interface eth[X]
+* set protocols rip network [ADDRESS/SUBNET] _EX:172.16.50.0/29_
