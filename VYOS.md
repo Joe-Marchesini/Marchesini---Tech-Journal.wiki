@@ -20,14 +20,14 @@
 
 ## DNS Forwarding
 * configure
-* set nat source rule 10 description "[DESCRIPTION]" _EX:"NAT FROM MGMT to LAN"_
-* set nat source rule 10 outbound-interface eth0
-* set nat source rule 10 source address [ADDRESS/SUBNET] _EX:172.16.50.0/29_
-* set nat source rule 10 translation address masquerade
+* set nat source rule [X] description "[DESCRIPTION]" _EX:"NAT FROM MGMT to LAN"_
+* set nat source rule [X] outbound-interface eth0
+* set nat source rule [X] source address [ADDRESS/SUBNET] _EX:172.16.50.0/29_
+* set nat source rule [X] translation address masquerade
 * commit
 * save
 ### To see nat rule (will only work if you have at least 1 nat rule made already)
-* show nat source rule 10
+* show nat source rule [X]
 
 ## RIP setup
 * set protocols rip interface eth[X]
