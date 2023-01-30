@@ -11,6 +11,13 @@
 * commit
 * save
 
+## Gateway
+* configure
+* set protocols static route 0.0.0.0/0 next-hop [GATEWAY ADDRESS]
+* set system name-server [DNS SERVER(usually same as Gateway address)]
+* commit
+* save
+
 ## DNS Forwarding
 * configure
 * set nat source rule 10 description [DESCRIPTION]
