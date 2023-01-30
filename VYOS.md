@@ -1,6 +1,6 @@
 ## Change user password
 * configure
-* set system login user [username] authentication plaintext-password [password]
+* set system login user [USERNAME] authentication plaintext-password [PASSWORD]
 * commit
 * save
 
@@ -8,5 +8,14 @@
 * configure
 * set interfaces ethernet eth[X] description [DESCRIPTION]
 * set interfaces ethernet eth[X] address [ADDRESS/SUBNET]
+* commit
+* save
+
+## DNS Forwarding
+* configure
+* set nat source rule 10 description [DESCRIPTION]
+* set nat source rule 10 outbound-interface eth0
+* set nat source rule 10 source address [ADDRESS/SUBNET] EX:172.16.50.0/29
+* set nat source rule 10 translation address masquerade
 * commit
 * save
