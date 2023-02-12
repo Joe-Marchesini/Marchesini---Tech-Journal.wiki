@@ -32,3 +32,7 @@
 ## RIP setup
 * set protocols rip interface eth[X]
 * set protocols rip network [ADDRESS/SUBNET] _EX:172.16.50.0/29_
+
+## Firewall zone config
+* set zone-policy zone [ZONE] interface [INTERFACE] EX: set zone-policy zone WAN interface eth0
+
