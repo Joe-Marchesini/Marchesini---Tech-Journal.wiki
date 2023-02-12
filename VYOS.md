@@ -34,5 +34,20 @@
 * set protocols rip network [ADDRESS/SUBNET] _EX:172.16.50.0/29_
 
 ## Firewall zone config
-* set zone-policy zone [ZONE] interface [INTERFACE] EX: set zone-policy zone WAN interface eth0
+* set zone-policy zone [ZONE1] interface [INTERFACE]
+* set firewall name [ZONE1]-to-[ZONE2] default-action drop
+* set firewall name [ZONE1]-to-[ZONE2] enable-default-log
+* set zone-policy zone [ZONE1] from [ZONE2] firewall name [ZONE2]-to-[ZONE1]
+### The following is an Example Usage of the commands above:
+* set zone-policy zone WAN interface eth0
+* set zone-policy zone DMZ interface eth1
+* set zone-policy zone LAN interface eth2
+* set firewall name WAN-to-DMZ default-action drop
+* set firewall name DMZ-to-WAN default-action drop
+* set firewall name WAN-to-DMZ enable-default-log 
+* set firewall name DMZ-to-WAN enable-default-log
+* set zone-policy zone WAN from DMZ firewall name DMZ-to-WAN 
+* set zone-policy zone DMZ from WAN firewall name WAN-to-DMZ 
+* commit
+* save
 
