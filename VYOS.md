@@ -53,3 +53,11 @@
 * commit
 * save
 
+## Firewall rule config
+* set firewall name [ZONE]-to-[ZONE] rule [X] action accept
+* set firewall name [ZONE]-to-[ZONE] rule [X] description [DESCRIPTION]
+* set firewall name [ZONE]-to-[ZONE] rule [X] destination address [ADDRESS]
+* set firewall name [ZONE]-to-[ZONE] rule [X] destination port [PORT]
+* set firewall name [ZONE]-to-[ZONE] rule [X] protocol [PROTOCOL] EX: tcp
+* -
+* set firewall name [ZONE]-to-[ZONE] rule [X] state established enable
