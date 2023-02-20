@@ -29,6 +29,15 @@
 ### To see nat rule (will only work if you have at least 1 nat rule made already)
 * show nat source rule [X]
 
+## Port Forwarding
+* configure
+* set nat destination rule [X] description "[DESCRIPTION]" _EX:"SSH->JUMP"_
+* set nat destination rule [X] destination port [XX] _EX:22_
+* set nat destination rule [X] inbound-interface eth0
+* set nat destination rule [X] translation address [ADDRESS] _EX:172.16.50.4_
+* set nat destination rule [X] translation port [XX] _EX:22_
+* set nat destination rule [X] protocol [PROTOCOL] EX: tcp
+
 ## RIP setup
 * set protocols rip interface eth[X]
 * set protocols rip network [ADDRESS/SUBNET] _EX:172.16.50.0/29_
