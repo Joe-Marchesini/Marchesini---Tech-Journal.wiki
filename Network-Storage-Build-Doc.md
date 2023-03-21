@@ -1,3 +1,3 @@
-This is a Build Doc for a Ceph cluster file system.
+This is a Build Doc for a Ceph cluster file system on CentOS 7 using only 1 system.
 # Build Instructions:
 * ...
