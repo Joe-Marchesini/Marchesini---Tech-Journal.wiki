@@ -39,3 +39,9 @@ This is a Build Doc for a Ceph cluster file system on CentOS 7 using only 1 syst
 * crushtool -c crush_map.cm -o new_crush_map.cm
 * sudo ceph osd setcrushmap -i new_crush_map.cm
 * sudo ceph status (cluster should now display "HEALTH_OK")
+## Create RBD file system
+* sudo ceph osd pool rbd
+* sudo ceph osd pool applicaton enable rbd rbd
+* sudo rbd create (name of rbd) --size (X)G
+* (you can repeat this as many times as you like)
+* sudo rbd list (displays rbds)
