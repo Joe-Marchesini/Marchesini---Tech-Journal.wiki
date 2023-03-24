@@ -23,7 +23,7 @@ This is a Build Doc for a Ceph cluster file system on CentOS 7 using only 1 syst
 * sudo cephadm install ceph
 ## Ceph cluster setup:
 * ip a (this is simply to see your IP address, for our use case we will setup the monitor on our docker virtual IP which should show up at the bottom as **docker0**)
-* sudo cephadm bootstrap --mon-ip <desired mon-ip> --dashboard-password-noupdate --initial-dashboard-user admin --initial-dashboard-password <password>
+* sudo cephadm bootstrap --mon-ip (desired mon-ip) --dashboard-password-noupdate --initial-dashboard-user admin --initial-dashboard-password <password>
 * sudo ceph status (you should see a display of your cluster with "HEALTH_WARN")
 ## Ceph OSD setup:
 * sudo ceph orch device ls (this is simply to see the available HDDs for OSD nodes)
