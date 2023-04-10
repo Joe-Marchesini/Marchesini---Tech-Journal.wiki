@@ -3,7 +3,7 @@
 ### Install WireGuard windows client:
 * https://www.wireguard.com/install/
 ### Setup new tunnel:
-* Click Add Tunnel -> Add empty tunnel...
+* Click Add Tunnel -> Add empty tunnel...  
 ![image](https://user-images.githubusercontent.com/39593578/230934556-ed41bc1c-e46e-4810-ad49-043a7e9c4199.png)
 * Edit configuration to look like so (fill in public key for [Peer] as the public key from VYOS setup after completing that...):
 ![image](https://user-images.githubusercontent.com/39593578/230935095-0239288f-1c0c-4bad-89f3-b3fca18a9a96.png)
